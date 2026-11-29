@@ -1,0 +1,355 @@
+
+body {
+  background-image: url("Pastel\ Starry\ Diagonal\ Stripes.png");
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  background-color: #050a14;
+  color: #97e3ff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  display: grid;
+  place-items: left;
+  min-height: 100vh;
+  padding: 20px;
+}
+.Heropart{
+   border: 2px solid #FED4E8;
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 750px;
+    margin: 30px auto;
+
+    background: linear-gradient(135deg, #FEFCE8,#FED4E8);
+
+}
+.hero-text-block {
+  max-width: 600px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 240, 255, 0.849);
+  border: 1px solid #FED4E8;
+  padding: 8px 16px;
+  border-radius: 30px;
+  margin-bottom: 5px;
+}
+
+.pulsing-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ff0bef;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #06b6d4;
+  animation: pulse 1.8s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.6);
+    opacity: 0.4;
+  }
+}
+
+.badge-text {
+  font-size: 0.85rem;
+  color: #78dbff;
+  font-family: monospace;
+  font-weight: 600;
+}
+
+.hero-name {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.hero-headline {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffa2cf;
+  margin: 12px 0 20px;
+}
+
+.highlight-text {
+  color:#78dbff;
+}
+
+
+.typewriter-cursor {
+  color: #78dbff;
+  font-weight: 300;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.hero-description {
+  color: #db98ff;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+#about{
+    text-align: center;
+}
+#info{
+    color: #DB98FF;
+    border: 3px solid #FF9ACB;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px auto;
+    background: #FEFCE8;
+    max-width: 900px;
+    font-family:  -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,;
+    font-size: 1rem;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+
+}
+
+.bento-container2 {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bento-grid2 {
+  display: grid;
+  justify-content: center;
+  gap: 20px;
+  
+}
+
+.bento-item2 {
+  background: #FFFDF7;
+  border: 1px solid #CDEEF0;
+  border-radius: 16px;
+  padding: 24px;
+  transition: border-color 0.3s ease;
+  text-align: center;
+}
+
+
+.bento-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.bento-item {
+  background: #FFFDF7;
+  border: 1px solid #fa74ff;
+  border-radius: 16px;
+  padding: 24px;
+  transition: border-color 0.3s ease;
+}
+
+.bento-item:hover {
+  border-color: #38bdf8;
+}
+
+.hero-card {
+  grid-column: span 2;
+  grid-row: span 2;
+  background: linear-gradient(135deg, #ff77d4, #adc6ff);
+}
+
+.wide-card {
+  grid-column: span 2;
+}
+
+.label {
+  color: #a4e4ff;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.bento-item h3 {
+  margin: 10px 0;
+  font-size: 1.25rem;
+}
+
+.bento-item p {
+  color: #1395ff;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+}
+  .hero-card, .wide-card {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+.color{
+  color: #46f6ff;
+}
+.color2{
+  color: #298b90;
+}
+.everything{
+    border: 2px solid #FED2E7;
+    border-radius: 20px;
+    max-width: 750px;
+    padding: 35px;
+    margin: 30px auto;
+    background: linear-gradient(#E5F7FE,#FED2E7);
+}
+.Herosection{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+} 
+.hero-right-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+.Resume{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.resumepic img{
+    width: 350px;
+    height: auto;
+    border-radius: 12px;
+}
+.cta-row{
+    display: flex;
+    justify-content: center;
+}
+
+.profile-card {
+  position: relative;
+  width: 320px;
+  height: 380px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #1e293b;
+  box-shadow: 0 20px 40px #F58FB2;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  background: #83C4F5;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #F58FB2;
+  padding: 10px 16px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffdce8;
+}
+
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: #F58FB2;
+  color: white;
+  padding: 12px 22px;
+
+}
+
+.btn-primary:hover {
+  background: #F58FB2;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(6, 182, 212, 0.3);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 5px solid #1e293b;
+}
+
+.btn-outline:hover {
+  border-color: #06b6d4;
+  color: #06b6d4;
+}
+
+
+.social-row {
+    border: 2px solid antiquewhite;
+    background-color: #F58FB2;
+    padding: 10px;
+    border-radius: 20px;
+    color: white;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.Resume{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.resumepic{
+    width: 350px;
+    height: auto;
+    border-radius: 12px;
+}
+.cta-row{
+    display: flex;
+    justify-content: center;
+}
+.Everything{
+    border: 2px solid #FED2E7;
+    border-radius: 20px;
+    max-width: 750px;
+    padding: 35px;
+    margin: 30px auto;
+    background: linear-gradient(#FEFCE8,#FED2E7);
+}
